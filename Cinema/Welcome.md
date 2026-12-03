@@ -1,5 +1,3 @@
-This is your new *vault*.
+дорогие друзья. я тут думаю, о чём именно будет следующий показ
 
-Make a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!
-
-When you are ready, delete this note and make the vault your own.
+в 17.00 в ближайшее воскресенье жду вас на кинопоказе. смотреть будем фильм "Она" Майка Джонса. поговорим про звук, про восприятия пространства, послушаем друг друга. приходите, пожалуйста. где бы вы ни были, чем бы ни занимались, мы будем ждать. Ваш Домашний кинопоказ
