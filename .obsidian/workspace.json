@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "my_notices/plan.md",
+                "file": "Cinema/ForeignCinemaHist/american-spanish_war/main file.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "plan"
+              "title": "main file"
             }
           },
           {
@@ -55,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinema/InfoTech/InfoTech-1.md",
+                "file": "Cinema/theory/Авторская теория.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "InfoTech-1"
+              "title": "Авторская теория"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,18 +231,30 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "8835517d60d3a62b",
+  "active": "4a0cddfc86b8b5e2",
   "lastOpenFiles": [
-    "Cinema/InfoTech/InfoTech-2.md",
-    "Cinema/InfoTech/InfoTech-1.md",
+    "Cinema/ForeignCinemaHist/american-spanish_war/glory_raising.mp4",
+    "Cinema/ForeignCinemaHist/american-spanish_war/main file.md",
+    "Cinema/ForeignCinemaHist/american-spanish_war/marine_battleship.mp4",
     "Cinema/ArtHist/ArtHist-1.md",
+    "Cinema/CinemaPsycho/CinemaPsycho-3.md",
+    "Cinema/Welcome.md",
+    "Cinema/Pasted image 20261013123349.png",
+    "Cinema/InfoTech/InfoTech-1.md",
+    "Cinema/InfoTech/InfoTech-2.md",
+    "Cinema/ForeignCinemaHist/ForeignCinemaHist-3-6.md",
+    "Cinema/ForeignCinemaHist/american-spanish_war",
+    "Cinema/ForeignCinemaHist/american-spanish_war/shooting_captured.mp4",
     "my_notices/plan.md",
     "Cinema/theory/Авторская теория.md",
+    "Cinema/MY_FilmAnalysis/La haine.md",
+    "Cinema/CinemaPsycho/CinemaPsycho-1.md",
+    "Cinema/CinemaCriticism/CinemaCriticism-1.md",
+    "Cinema/ForeignCinemaHist/ForeignCinemaHist-1.md",
+    "Cinema/ForeignCinemaHist/ForeignCinemaHist-2.md",
     "Cinema/theory",
     "Cinema/ModernFilmmaking/ModernFilmMaking-1.md",
     "Cinema/ModernFilmmaking",
-    "Cinema/ForeignCinemaHist/ForeignCinemaHist-3-6.md",
-    "Cinema/CinemaCriticism/CinemaCriticism-1.md",
     "Cinema/CinemaCriticism",
     "Espaniol/lessons_darya/39PreferitoIndefenido.md",
     "Espaniol/Pasted image 20261101201801.png",
@@ -254,30 +266,17 @@
     "Espaniol/Pasted image 20260906144716.png",
     "Espaniol/Pasted image 20260906144556.png",
     "Espaniol/Pasted image 20260906144419.png",
-    "Espaniol/Pasted image 20260902190032.png",
     "Espaniol/lessons_darya/42.md",
     "Espaniol/lessons_darya/41.md",
     "Cinema/InterCulturalInteraction/essay.md",
     "Cinema/InterCulturalInteraction/Эффект гарнира_ четыре лекции о межкультурном взаимодействии.pdf",
     "Cinema/InterCulturalInteraction/Андерсон Б. - Воображаемые сообщества. Размышления об истоках и распространении национализма - 2016.pdf",
     "Cinema/InterCulturalInteraction/Хобсбаум.pdf",
-    "Cinema/InterCulturalInteraction/Хобсбаум Э. Нации и национализм после 1780 года.pdf",
     "Cinema/InterCulturalInteraction/InterCulturalInteraction-1.md",
     "Cinema/ArtManagment/ArtManagment-1.md",
     "Cinema/ModernArt/ModernArt-1.md",
     "Cinema/Engl/Engl-1.md",
-    "Cinema/CinemaPsycho/CinemaPsycho-1.md",
     "my_notices/buff.md",
-    "my_notices/MIPT_courses/1sem_mag/Прога.md",
-    "preterito-perfecto-simple-o-compuesto_deberes.pdf",
-    "Espaniol/lessons_darya/39PreteritoIndefenido.md",
-    "Espaniol/lessons_darya/40.md",
-    "Espaniol/lessons_darya/38.md",
-    "Espaniol/imgs",
-    "Cinema/Welcome.md",
-    "Cinema/ForeignCinemaHist/ForeignCinemaHist-2.md",
-    "Cinema/ForeignCinemaHist/ForeignCinemaHist-1.md",
-    "АнМех/plan.md",
-    "my_notices/MIPT_courses/1sem_mag/TMO/tmo_visual_results/stationary_states.csv"
+    "my_notices/MIPT_courses/1sem_mag/Прога.md"
   ]
 }
