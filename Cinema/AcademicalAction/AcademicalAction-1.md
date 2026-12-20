@@ -9,7 +9,7 @@
 
 ## deberes
 - [x] найти предмет исследования, написать про разные фокусы в [портал](https://artofmethod.ru/c/rsuch-closed/magistratura/7) 📅 2026-11-01 ✅ 2026-11-14
-- [ ] начать заполнять [форму](https://schtein.ru/content/workingmaterials/Matrix-f.pdf) 📅 2026-12-01
+- [x] начать заполнять [форму](https://schtein.ru/content/workingmaterials/Matrix-f.pdf) 📅 2026-12-01 ✅ 2026-12-17
 
 
 

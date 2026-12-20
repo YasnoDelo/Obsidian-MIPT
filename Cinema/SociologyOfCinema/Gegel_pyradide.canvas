@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"a58ca23a0dada8b3","type":"text","text":"природные отношения (желание здесь немедленно удовлетворяется при совпадении циклов)","x":-260,"y":-20,"width":385,"height":120},
+		{"id":"09a3036a65ad9418","type":"text","text":"Дух здесь находится в бесконечном цикле","x":200,"y":10,"width":250,"height":60},
+		{"id":"ce22e255840d237e","type":"text","text":"возникает культура как разрыв природного цикла","x":-260,"y":-160,"width":385,"height":100},
+		{"id":"fb7eb305403af34e","x":200,"y":-140,"width":250,"height":60,"type":"text","text":"Здесь лежит стремление к абсолютному духу "}
+	],
+	"edges":[
+		{"id":"eb416b9992ed03f8","fromNode":"a58ca23a0dada8b3","fromSide":"right","toNode":"09a3036a65ad9418","toSide":"left"},
+		{"id":"7ed870ecdfd3c6d3","fromNode":"a58ca23a0dada8b3","fromSide":"top","toNode":"ce22e255840d237e","toSide":"bottom"},
+		{"id":"2a451e8d14f45f13","fromNode":"ce22e255840d237e","fromSide":"right","toNode":"fb7eb305403af34e","toSide":"left"}
+	]
+}
